@@ -1,6 +1,6 @@
 {
   "version": "5.3.0",
-  "date": "۱۴۰۵/۱۰/۰۵",
+  "date": "۱۴۰۵/۱۰/۰۶",
   "url": "https://github.com/sapann1370-creator/click-releases/releases/download/v5.3.0/Click-Accounting-Setup-5.3.0.exe",
   "notes": [
     "حسابداری کلیک — نسخهٔ ۵.۳.۰",
@@ -18,5 +18,5 @@
     "- پیامک: ارسال با الگوی sms.ir از خط خدماتی",
     "- بهای تمام‌شده و اصلاح محاسبهٔ سود"
   ],
-  "sha256": "a35360192abcdc3346599c6f349ad0eff309622c298f8d36afbd2edc6f0e0966"
+  "sha256": "1c3c81e9655130a1a5901f8a87aefabfcbd391f6be408da6608628a6bf4e48d3"
 }
